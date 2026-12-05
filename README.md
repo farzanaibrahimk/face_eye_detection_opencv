@@ -71,9 +71,9 @@ Detection performance depends on lighting, face orientation, occlusion and image
 - Video frame processing and webcam integration
 - Visualisation using bounding boxes and Matplotlib
 
-- Author
+Author
+
 Farzana Ibrahim
 
-Author
-Faa Irahim
-GitHub
+
+
